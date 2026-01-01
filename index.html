@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT – Computer System Services | Section 11-Maguayan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #0f0f23 0%, #1e3a8a 50%, #0f0f23 100%);
+            color: #e2e8f0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="%23ffffff" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            animation: moveGrid 20s linear infinite;
+        }
+        @keyframes moveGrid {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(10px); }
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #60a5fa;
+            text-shadow: 0 0 20px #60a5fa;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 20px #60a5fa; }
+            to { text-shadow: 0 0 30px #60a5fa, 0 0 40px #60a5fa; }
+        }
+        .hero p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+            color: #cbd5e1;
+        }
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #60a5fa;
+        }
+        .about, .services, .class-info, .adviser {
+            background: rgba(15, 23, 42, 0.8);
+            border-radius: 10px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+        .about:hover, .services:hover, .class-info:hover, .adviser:hover {
+            transform: translateY(-10px);
+        }
+        .services ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .services li {
+            background: #1e40af;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 8px;
+            width: 250px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .services li:hover {
+            background: #3b82f6;
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(59, 130, 246, 0.5);
+        }
+        .class-info, .adviser {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .card {
+            background: #1e40af;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            width: 100%;
+            max-width: 400px;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            background: #3b82f6;
+            transform: scale(1.05);
+        }
+        /* Footer */
+        footer {
+            background: #0f172a;
+            padding: 40px 0;
+            text-align: center;
+        }
+        footer .icons {
+            margin-top: 20px;
+        }
+        footer i {
+            font-size: 2rem;
+            margin: 0 15px;
+            color: #60a5fa;
+            transition: all 0.3s ease;
+        }
+        footer i:hover {
+            color: #3b82f6;
+            transform: rotate(360deg);
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1.2rem;
+            }
+            h2 {
+                font-size: 2rem;
+            }
+            .services ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            .services li {
+                width: 80%;
+            }
+        }
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3b82f6;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>ICT – Computer System Services</h1>
+                <p>Section 11-Maguayan</p>
+                <a href="#about" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Program -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About the Program</h2>
+            <p>The ICT – Computer System Services program equips students with essential skills in computer hardware, software, and networking. Its purpose is to prepare learners for careers in IT support, system maintenance, and troubleshooting, fostering innovation and technical proficiency in a digital world.</p>
+        </div>
+    </section>
+
+    <!-- Services / Skills -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Services / Skills</h2>
+            <ul>
+                <li><i class="fas fa-cogs"></i><br>Computer Hardware Servicing</li>
+                <li><i class="fas fa-tools"></i><br>Troubleshooting</li>
+                <li><i class="fas fa-network-wired"></i><br>Networking Basics</li>
+                <li><i class="fas fa-download"></i><br>Software Installation</li>
+                <li><i class="fas fa-wrench"></i><br>System Maintenance</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Class Information -->
+    <section id="class-info" class="class-info">
+        <div class="container">
+            <h2>Class Information</h2>
+            <div class="card">
+                <h3>Section 11-Maguayan</h3>
+                <p>This section focuses on hands-on learning in ICT Computer System Services. Students engage in practical projects, group activities, and real-world simulations to build expertise.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adviser Section -->
+    <section id="adviser" class="adviser">
+        <div class="container">
+            <h2>Adviser</h2>
+            <div class="card">
+                <h3>Kim Majabague</h3>
+                <p>Our dedicated adviser guides the class through the ICT curriculum, providing mentorship and support to ensure academic excellence and skill development.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Section 11-Maguayan. All rights reserved.</p>
+            <div class="icons">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fas fa-envelope"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JS for additional interactivity (e.g., scroll animations)
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        // Initial setup for fade-in
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(50px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        });
+    </script>
+</body>
+</html>
